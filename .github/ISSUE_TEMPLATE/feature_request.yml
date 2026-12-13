@@ -1,0 +1,28 @@
+name: Feature request
+description: Suggest a new resource, attribute or behavior.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What do you want to do, and why is it not possible today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: An example configuration is welcome.
+      render: hcl
+  - type: input
+    id: unifi_versions
+    attributes:
+      label: UniFi OS and Drive versions
+      placeholder: UniFi OS 6.0.20, Drive 4.6.4
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: The feature does not need to delete user data.
